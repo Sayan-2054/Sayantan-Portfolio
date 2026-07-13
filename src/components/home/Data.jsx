@@ -55,7 +55,7 @@ const Data = () => {
                 </svg>
         </h1>
         <h3 className="home__subtitle">Software Development Engineer</h3>
-        <p className="home__description">I'm Sayantan Chowdhury, an engineer and developer building scalable systems and intuitive web experiences, backed by real-world fintech and debugging expertise.</p>
+        <p className="home__description">I'm Sayantan Chowdhury, a Software Development Engineer currently working in State Street Corporation who enjoys building scalable software, exploring modern technologies, and solving real-world engineering challenges through thoughtful and reliable solutions.</p>
 
         <a href="#contact" className="button button--flex">
             Say Hello

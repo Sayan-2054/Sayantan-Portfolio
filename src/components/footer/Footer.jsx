@@ -34,7 +34,7 @@ const Footer = () => {
         </a>
             </div>
 
-            <span className="footer__copy">&#169; Sayantan Chowdhury 2025. All rights reserved.</span>
+            <span className="footer__copy">&#169; Sayantan Chowdhury 2026. All rights reserved.</span>
         </div>
     </footer>
   )

@@ -9,7 +9,7 @@ const About = () => {
   return (
     <section className="about section" id="about">
         <h2 className="section__title">About Me</h2>
-        <span className="section__subtitle">My introduction</span>
+        <span className="section__subtitle">My Introduction</span>
 
         <div className="about__container container grid">
             <img src={AboutImg} alt="" className="about__img" />
@@ -17,7 +17,7 @@ const About = () => {
             <div className="about__data">
                 <Info />
 
-                <p className="about__description">I'm a passionate, efficient, and curious developer with a strong foundation in software engineering and real-world fintech systems, experienced in debugging, building, and optimizing scalable applications. I thrive on learning, solving complex problems, and creating impactful digital solutions that make a difference.</p>
+                <p className="about__description">I'm a Software Development Engineer currently working in State Street Corporation with a strong foundation in software engineering and experience building, debugging, and optimizing enterprise-scale applications in the fintech industry. Passionate about writing clean, efficient code and solving complex technical challenges, I enjoy designing reliable software that delivers real-world impact. I continuously seek opportunities to learn new technologies, improve my craft, and contribute to high-quality engineering solutions.</p>
 
                 <a download="" href={CV} className="button button--flex">Download Resume/CV
                 <svg
