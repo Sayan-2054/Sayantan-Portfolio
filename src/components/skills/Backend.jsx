@@ -76,8 +76,8 @@ const Backend = () => {
                 <i class='bx bx-badge-check'></i>
 
                 <div>
-                    <h3 className="skills__name">Java (JSP & Servlets)</h3>
-                    <span className="skills__level">Basic</span>
+                    <h3 className="skills__name">Java (Spring Boot, REST API, Microservices)</h3>
+                    <span className="skills__level">Intermediate</span>
                 </div>
                 </div>
             </div>
