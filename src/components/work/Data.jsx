@@ -8,6 +8,7 @@ import Work7 from "../../assets/work7.png"
 import Work8 from "../../assets/work8.png"
 import Work9 from "../../assets/work9.png"
 import Work10 from "../../assets/work10.png"
+import Work11 from "../../assets/work11.png"
 
 export const projectsData = [
     {
